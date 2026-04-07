@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="./styles/checkout.css">
+</head>
+<body>
+    <header class="js-checkout-header checkout-header">
+        <div class="header-content">
+            <section class="left-section">
+                <a href="." data-testid="amazon-logo">
+                    <img src="./images/ratings/amazon-logo-white.png"  class="amazon-logo-check">
+                    <!-- <img class="amazon-mobile-logo" src="./images/ratings/amazon-mobile-logo-white.png" alt=""> -->
+                </a>
+            </section>
+            <section class="middle-section checkout-text">
+                checkout(
+                <a href="/index.html" class="js-return-to-home-link return-to-home-link" data-testid="cart-quantity">
+                    26 items
+                </a>
+                ) 
+            </section>
+            <section class="right-section">
+                <img src="./images/icon/checkout-lock-icon.png" alt="">
+            </section>
+        </div>
+    </header>
+
+
+    <main>
+        <div class="page-title">Review your order</div>
+        <section class="checkout-grid">
+            <div class="js-cart-summary cart-summary">
+                    <!-- // this is our cart section generatd by using js -->
+            </div>
+
+
+
+            <!-- this is summary section -->
+            <div class="js-payment-summary payment-summary">
+                    <!-- summary cart generate using javascript -->
+            </div>
+
+
+        </section>
+    </main>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js" crossorigin="anonymous"></script>
+<script type="module" src="/script/checkout.js"></script>
+</body>
+</html>
